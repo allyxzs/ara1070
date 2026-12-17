@@ -1,0 +1,70 @@
+{
+  "segments": [
+    {
+      "name": "North Gate",
+      "km_start": 0,
+      "km_end": 18,
+      "flow_vph": 1800,
+      "capacity_vph": 3200,
+      "pavement_score": 88,
+      "incidents": 0,
+      "avg_speed_kmh": 92,
+      "speed_limit_kmh": 100
+    },
+    {
+      "name": "River Bridge",
+      "km_start": 18,
+      "km_end": 34,
+      "flow_vph": 2600,
+      "capacity_vph": 3400,
+      "pavement_score": 76,
+      "incidents": 1,
+      "avg_speed_kmh": 68,
+      "speed_limit_kmh": 80
+    },
+    {
+      "name": "Central Interchange",
+      "km_start": 34,
+      "km_end": 47,
+      "flow_vph": 3900,
+      "capacity_vph": 3600,
+      "pavement_score": 58,
+      "incidents": 3,
+      "avg_speed_kmh": 34,
+      "speed_limit_kmh": 80
+    },
+    {
+      "name": "Hill Climb",
+      "km_start": 47,
+      "km_end": 72,
+      "flow_vph": 2100,
+      "capacity_vph": 2600,
+      "pavement_score": 44,
+      "incidents": 2,
+      "avg_speed_kmh": 41,
+      "speed_limit_kmh": 90
+    },
+    {
+      "name": "Coastal Straight",
+      "km_start": 72,
+      "km_end": 105,
+      "flow_vph": 1500,
+      "capacity_vph": 3000,
+      "pavement_score": 92,
+      "incidents": 0,
+      "avg_speed_kmh": 98,
+      "speed_limit_kmh": 110
+    },
+    {
+      "name": "Port Access",
+      "km_start": 105,
+      "km_end": 121,
+      "flow_vph": 3350,
+      "capacity_vph": 2800,
+      "pavement_score": 35,
+      "incidents": 6,
+      "avg_speed_kmh": 16,
+      "speed_limit_kmh": 60
+    }
+  ]
+}
